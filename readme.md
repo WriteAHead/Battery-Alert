@@ -1,4 +1,4 @@
-# 🔋 Battery Alert — Day 1
+# 🔋 Battery Alert 
 
 Never let your laptop die again.
 
